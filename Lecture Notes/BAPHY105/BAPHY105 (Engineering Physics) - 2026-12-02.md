@@ -21,7 +21,7 @@ tags:
 
 **TOPICS COVERED**
 
-- Discussed the flow of the [syllabus](./BAPHY105%20(Course%20Outcomes%20and%20Syllabus).md) for the course ([Syllabus PDF](./BAPHY105_ENGINEERING-PHYSICS_ELA_1.0_0_BAPHY105.pdf)).
+- Discussed the flow of the [syllabus](../../Materials/BAPHY105/BAPHY105%20(Course%20Outcomes%20and%20Syllabus).md) for the course ([Syllabus PDF](../../Materials/BAPHY105/BAPHY105_ENGINEERING-PHYSICS_ELA_1.0_0_BAPHY105.pdf)).
 - Informed that weekly non-graded evaluations for progress will be conducted.
 - Quiz 1, 2, and 3 are before CAT-1, CAT-2, and FAT, and align with CO-1, CO-2, and CO-3.
 - Quizzes will be conducted on Moodle.
@@ -34,11 +34,11 @@ tags:
 | **CO-2** | **Apply** matrix algebra and Dirac notation for the understanding of quantum mechanical problems involving linear operators, eigenvalues and eigenvectors. | Quiz 2 (before CAT-2) |
 | **CO-3** | **Solve** the particle in 1-D and 3-D potential box problem using the principles of quantum mechanics. | Quiz 3 (before FAT) |
 | **CO-4** | **Apply** fundamental concepts of quantum states and operators to understand the principles of quantum computing. | — |
-| **CO-5** | **Demonstrate** quantum and optical phenomena through experiments and quantum operations through simulations. | Lab ([Lab Notes](./BAPHY105(L)%20(Engineering%20Physics%20Laboratory).md)) |
+| **CO-5** | **Demonstrate** quantum and optical phenomena through experiments and quantum operations through simulations. | Lab ([Lab Notes](./BAPHY105(L)%20(Engineering%20Physics%20Laboratory)%20-%202026-12-02.md)) |
 
 **SYLLABUS FLOW (45 Lecture Hours)**
 
-Full details (objectives, textbooks, and CHAMP projects): [Course Outcomes and Syllabus](./BAPHY105%20(Course%20Outcomes%20and%20Syllabus).md)
+Full details (objectives, textbooks, and CHAMP projects): [Course Outcomes and Syllabus](../../Materials/BAPHY105/BAPHY105%20(Course%20Outcomes%20and%20Syllabus).md)
 
 | Module | Title | Hours | Topics |
 | :---: | :--- | :---: | :--- |

@@ -25,7 +25,7 @@ tags:
 
 **CYCLE 1 - EXPERIMENTS**
 
-Lab Manual: [Cycle 1 Lab Manual](./FALLSEM2026-27_VL_BAPHY105_00100_ELA_2026-07-24_Cycle-1-LabManuals.pdf)
+Lab Manual: [Cycle 1 Lab Manual](../../Materials/BAPHY105/FALLSEM2026-27_VL_BAPHY105_00100_ELA_2026-07-24_Cycle-1-LabManuals.pdf)
 
 1. Photo-diode Characteristics
 2. Laser Diffraction by Grating
@@ -38,12 +38,12 @@ Lab Manual: [Cycle 1 Lab Manual](./FALLSEM2026-27_VL_BAPHY105_00100_ELA_2026-07-
 
 **EXPECTATIONS**
 
-- It is expected for the students to come having read material ([lab manual](./FALLSEM2026-27_VL_BAPHY105_00100_ELA_2026-07-24_Cycle-1-LabManuals.pdf), videos and other online material) on the theory and performance of the experiment. There will be no spoon-feeding and faculty and TA only are there for any breakage, damage of instruments, etc. This is to cultivate a sense of experiment, wonder and "self-determination" (??).
+- It is expected for the students to come having read material ([lab manual](../../Materials/BAPHY105/FALLSEM2026-27_VL_BAPHY105_00100_ELA_2026-07-24_Cycle-1-LabManuals.pdf), videos and other online material) on the theory and performance of the experiment. There will be no spoon-feeding and faculty and TA only are there for any breakage, damage of instruments, etc. This is to cultivate a sense of experiment, wonder and "self-determination" (??).
 - One must maintain a record notebook. Prior to every experiment content regarding that experiment must be written out and brought. Following readings, it will be signed and corrected on the same day.
 
 **GROUP (G-4 — Photodiode)**
 
-Full list: [Groups PDF](./Groups.pdf)
+Full list: [Groups PDF](../../Materials/BAPHY105/Groups.pdf)
 
 | Program | Register No | Name | Group | Experiment |
 | :--- | :--- | :--- | :--- | :--- |

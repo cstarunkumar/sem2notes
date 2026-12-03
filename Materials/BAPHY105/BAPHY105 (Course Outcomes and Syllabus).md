@@ -17,7 +17,7 @@ tags:
 # BAPHY105 — Engineering Physics (Course Outcomes & Syllabus)
 
 Source PDF: [BAPHY105 Syllabus PDF](./BAPHY105_ENGINEERING-PHYSICS_ELA_1.0_0_BAPHY105.pdf)  
-Related Notes: [Theory — Lecture 1](./BAPHY105%20(Engineering%20Physics).md) · [Lab Notes](./BAPHY105(L)%20(Engineering%20Physics%20Laboratory).md)
+Related Notes: [Theory — Lecture 1 (2026-12-02)](../../Lecture%20Notes/BAPHY105/BAPHY105%20(Engineering%20Physics)%20-%202026-12-02.md) · [Lab Notes (2026-12-02)](../../Lecture%20Notes/BAPHY105/BAPHY105(L)%20(Engineering%20Physics%20Laboratory)%20-%202026-12-02.md)
 
 ---
 
